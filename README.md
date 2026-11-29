@@ -43,6 +43,7 @@ This is just the beginning. 🌱
 | [1122-relative-sort-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1122-relative-sort-array) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Dhruv-byte-png/DSA_/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhruv-byte-png/DSA_/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1390-four-divisors](https://github.com/Dhruv-byte-png/DSA_/tree/master/1390-four-divisors) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Dhruv-byte-png/DSA_/tree/master/1441-build-an-array-with-stack-operations) |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Dhruv-byte-png/DSA_/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -78,6 +79,7 @@ This is just the beginning. 🌱
 | [0910-smallest-range-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0910-smallest-range-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Dhruv-byte-png/DSA_/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1323-maximum-69-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/1323-maximum-69-number) |
+| [1390-four-divisors](https://github.com/Dhruv-byte-png/DSA_/tree/master/1390-four-divisors) |
 | [1688-count-of-matches-in-tournament](https://github.com/Dhruv-byte-png/DSA_/tree/master/1688-count-of-matches-in-tournament) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2396-strictly-palindromic-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/2396-strictly-palindromic-number) |
@@ -466,4 +468,12 @@ This is just the beginning. 🌱
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Prime Factorization
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/Dhruv-byte-png/DSA_/tree/master/1390-four-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/Dhruv-byte-png/DSA_/tree/master/1390-four-divisors) |
 <!---LeetCode Topics End-->
