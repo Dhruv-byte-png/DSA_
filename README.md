@@ -55,6 +55,7 @@ This is just the beginning. 🌱
 | [1848-minimum-distance-to-the-target-element](https://github.com/Dhruv-byte-png/DSA_/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Dhruv-byte-png/DSA_/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1982-find-array-given-subset-sums](https://github.com/Dhruv-byte-png/DSA_/tree/master/1982-find-array-given-subset-sums) |
 | [1991-find-the-middle-index-in-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1991-find-the-middle-index-in-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Dhruv-byte-png/DSA_/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2404-most-frequent-even-element](https://github.com/Dhruv-byte-png/DSA_/tree/master/2404-most-frequent-even-element) |
@@ -105,6 +106,7 @@ This is just the beginning. 🌱
 | [1122-relative-sort-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1122-relative-sort-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Dhruv-byte-png/DSA_/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/1748-sum-of-unique-elements) |
+| [1982-find-array-given-subset-sums](https://github.com/Dhruv-byte-png/DSA_/tree/master/1982-find-array-given-subset-sums) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Dhruv-byte-png/DSA_/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2404-most-frequent-even-element](https://github.com/Dhruv-byte-png/DSA_/tree/master/2404-most-frequent-even-element) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Dhruv-byte-png/DSA_/tree/master/3483-unique-3-digit-even-numbers) |
@@ -133,6 +135,7 @@ This is just the beginning. 🌱
 | [1471-the-k-strongest-values-in-an-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Dhruv-byte-png/DSA_/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Dhruv-byte-png/DSA_/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [1982-find-array-given-subset-sums](https://github.com/Dhruv-byte-png/DSA_/tree/master/1982-find-array-given-subset-sums) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -152,6 +155,7 @@ This is just the beginning. 🌱
 | [0229-majority-element-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/0347-top-k-frequent-elements) |
 | [1748-sum-of-unique-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/1748-sum-of-unique-elements) |
+| [1982-find-array-given-subset-sums](https://github.com/Dhruv-byte-png/DSA_/tree/master/1982-find-array-given-subset-sums) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Dhruv-byte-png/DSA_/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2404-most-frequent-even-element](https://github.com/Dhruv-byte-png/DSA_/tree/master/2404-most-frequent-even-element) |
 ## Quickselect
