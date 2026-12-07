@@ -42,6 +42,7 @@ This is just the beginning. 🌱
 | [0910-smallest-range-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/0912-sort-an-array) |
 | [0929-unique-email-addresses](https://github.com/Dhruv-byte-png/DSA_/tree/master/0929-unique-email-addresses) |
+| [1046-last-stone-weight](https://github.com/Dhruv-byte-png/DSA_/tree/master/1046-last-stone-weight) |
 | [1089-duplicate-zeros](https://github.com/Dhruv-byte-png/DSA_/tree/master/1089-duplicate-zeros) |
 | [1122-relative-sort-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1122-relative-sort-array) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Dhruv-byte-png/DSA_/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -147,6 +148,7 @@ This is just the beginning. 🌱
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Dhruv-byte-png/DSA_/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/Dhruv-byte-png/DSA_/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
