@@ -276,6 +276,7 @@ This is just the beginning. 🌱
 | [0020-valid-parentheses](https://github.com/Dhruv-byte-png/DSA_/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Dhruv-byte-png/DSA_/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/0065-valid-number) |
+| [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/Dhruv-byte-png/DSA_/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dhruv-byte-png/DSA_/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0541-reverse-string-ii) |
@@ -416,6 +417,7 @@ This is just the beginning. 🌱
 | [0144-binary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
@@ -431,6 +433,7 @@ This is just the beginning. 🌱
 | [0144-binary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -446,6 +449,7 @@ This is just the beginning. 🌱
 | [0144-binary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Sliding Window
@@ -461,6 +465,7 @@ This is just the beginning. 🌱
 | [0078-subsets](https://github.com/Dhruv-byte-png/DSA_/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Dhruv-byte-png/DSA_/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0090-subsets-ii) |
+| [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/0494-target-sum) |
 ## 0-1 Knapsack
 |  |
