@@ -369,6 +369,7 @@ This is just the beginning. 🌱
 | [0094-binary-tree-inorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0145-binary-tree-postorder-traversal) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Dhruv-byte-png/DSA_/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Dhruv-byte-png/DSA_/tree/master/1021-remove-outermost-parentheses) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Dhruv-byte-png/DSA_/tree/master/1441-build-an-array-with-stack-operations) |
@@ -418,6 +419,7 @@ This is just the beginning. 🌱
 | [0145-binary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
@@ -434,6 +436,7 @@ This is just the beginning. 🌱
 | [0145-binary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0589-n-ary-tree-preorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
