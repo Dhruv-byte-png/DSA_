@@ -430,6 +430,7 @@ This is just the beginning. 🌱
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruv-byte-png/DSA_/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0897-increasing-order-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -449,6 +450,7 @@ This is just the beginning. 🌱
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -471,6 +473,7 @@ This is just the beginning. 🌱
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruv-byte-png/DSA_/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0897-increasing-order-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0938-range-sum-of-bst) |
 ## Sliding Window
 |  |
 | ------- |
@@ -499,6 +502,7 @@ This is just the beginning. 🌱
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruv-byte-png/DSA_/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0897-increasing-order-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0897-increasing-order-search-tree) |
+| [0938-range-sum-of-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0938-range-sum-of-bst) |
 ## Database
 |  |
 | ------- |
