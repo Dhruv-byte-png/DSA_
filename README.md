@@ -393,6 +393,7 @@ This is just the beginning. 🌱
 | [0112-path-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/Dhruv-byte-png/DSA_/tree/master/0279-perfect-squares) |
+| [0617-merge-two-binary-trees](https://github.com/Dhruv-byte-png/DSA_/tree/master/0617-merge-two-binary-trees) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -425,6 +426,7 @@ This is just the beginning. 🌱
 | [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/Dhruv-byte-png/DSA_/tree/master/0617-merge-two-binary-trees) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -448,6 +450,7 @@ This is just the beginning. 🌱
 | [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/Dhruv-byte-png/DSA_/tree/master/0617-merge-two-binary-trees) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0938-range-sum-of-bst) |
@@ -468,6 +471,7 @@ This is just the beginning. 🌱
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/Dhruv-byte-png/DSA_/tree/master/0257-binary-tree-paths) |
+| [0617-merge-two-binary-trees](https://github.com/Dhruv-byte-png/DSA_/tree/master/0617-merge-two-binary-trees) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0701-insert-into-a-binary-search-tree) |
