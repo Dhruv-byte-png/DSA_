@@ -35,6 +35,7 @@ This is just the beginning. 🌱
 | [0643-maximum-average-subarray-i](https://github.com/Dhruv-byte-png/DSA_/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/Dhruv-byte-png/DSA_/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/Dhruv-byte-png/DSA_/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/Dhruv-byte-png/DSA_/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Dhruv-byte-png/DSA_/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0896-monotonic-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/0896-monotonic-array) |
@@ -107,6 +108,7 @@ This is just the beginning. 🌱
 | [0347-top-k-frequent-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0523-continuous-subarray-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/0523-continuous-subarray-sum) |
+| [0705-design-hashset](https://github.com/Dhruv-byte-png/DSA_/tree/master/0705-design-hashset) |
 | [0929-unique-email-addresses](https://github.com/Dhruv-byte-png/DSA_/tree/master/0929-unique-email-addresses) |
 | [1122-relative-sort-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1122-relative-sort-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Dhruv-byte-png/DSA_/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -202,6 +204,7 @@ This is just the beginning. 🌱
 | [0206-reverse-linked-list](https://github.com/Dhruv-byte-png/DSA_/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Dhruv-byte-png/DSA_/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Dhruv-byte-png/DSA_/tree/master/0328-odd-even-linked-list) |
+| [0705-design-hashset](https://github.com/Dhruv-byte-png/DSA_/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/Dhruv-byte-png/DSA_/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Dhruv-byte-png/DSA_/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Dhruv-byte-png/DSA_/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -544,6 +547,7 @@ This is just the beginning. 🌱
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Dhruv-byte-png/DSA_/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0705-design-hashset](https://github.com/Dhruv-byte-png/DSA_/tree/master/0705-design-hashset) |
 ## Data Stream
 |  |
 | ------- |
@@ -556,4 +560,8 @@ This is just the beginning. 🌱
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dhruv-byte-png/DSA_/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Dhruv-byte-png/DSA_/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
