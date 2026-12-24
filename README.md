@@ -81,6 +81,7 @@ This is just the beginning. 🌱
 | [0089-gray-code](https://github.com/Dhruv-byte-png/DSA_/tree/master/0089-gray-code) |
 | [0279-perfect-squares](https://github.com/Dhruv-byte-png/DSA_/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Dhruv-byte-png/DSA_/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Dhruv-byte-png/DSA_/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Dhruv-byte-png/DSA_/tree/master/0396-rotate-function) |
 | [0523-continuous-subarray-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/0523-continuous-subarray-sum) |
 | [0593-valid-square](https://github.com/Dhruv-byte-png/DSA_/tree/master/0593-valid-square) |
@@ -237,6 +238,7 @@ This is just the beginning. 🌱
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Dhruv-byte-png/DSA_/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Dhruv-byte-png/DSA_/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/2396-strictly-palindromic-number) |
 ## Minimax
 |  |
