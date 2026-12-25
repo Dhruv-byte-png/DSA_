@@ -85,6 +85,7 @@ This is just the beginning. 🌱
 | [0396-rotate-function](https://github.com/Dhruv-byte-png/DSA_/tree/master/0396-rotate-function) |
 | [0523-continuous-subarray-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/0523-continuous-subarray-sum) |
 | [0593-valid-square](https://github.com/Dhruv-byte-png/DSA_/tree/master/0593-valid-square) |
+| [0672-bulb-switcher-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Dhruv-byte-png/DSA_/tree/master/0836-rectangle-overlap) |
 | [0910-smallest-range-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0910-smallest-range-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Dhruv-byte-png/DSA_/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -347,6 +348,7 @@ This is just the beginning. 🌱
 | [0089-gray-code](https://github.com/Dhruv-byte-png/DSA_/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0672-bulb-switcher-ii) |
 ## Merge Sort
 |  |
 | ------- |
@@ -404,6 +406,7 @@ This is just the beginning. 🌱
 | [0226-invert-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/Dhruv-byte-png/DSA_/tree/master/0279-perfect-squares) |
 | [0617-merge-two-binary-trees](https://github.com/Dhruv-byte-png/DSA_/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0672-bulb-switcher-ii) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -462,6 +465,7 @@ This is just the beginning. 🌱
 | [0590-n-ary-tree-postorder-traversal](https://github.com/Dhruv-byte-png/DSA_/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/Dhruv-byte-png/DSA_/tree/master/0617-merge-two-binary-trees) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0671-second-minimum-node-in-a-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Dhruv-byte-png/DSA_/tree/master/0672-bulb-switcher-ii) |
 | [0897-increasing-order-search-tree](https://github.com/Dhruv-byte-png/DSA_/tree/master/0897-increasing-order-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Dhruv-byte-png/DSA_/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
