@@ -64,6 +64,7 @@ This is just the beginning. 🌱
 | [2256-minimum-average-difference](https://github.com/Dhruv-byte-png/DSA_/tree/master/2256-minimum-average-difference) |
 | [2404-most-frequent-even-element](https://github.com/Dhruv-byte-png/DSA_/tree/master/2404-most-frequent-even-element) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Dhruv-byte-png/DSA_/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2784-check-if-array-is-good](https://github.com/Dhruv-byte-png/DSA_/tree/master/2784-check-if-array-is-good) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Dhruv-byte-png/DSA_/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Dhruv-byte-png/DSA_/tree/master/3364-minimum-positive-sum-subarray) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Dhruv-byte-png/DSA_/tree/master/3483-unique-3-digit-even-numbers) |
@@ -120,6 +121,7 @@ This is just the beginning. 🌱
 | [1982-find-array-given-subset-sums](https://github.com/Dhruv-byte-png/DSA_/tree/master/1982-find-array-given-subset-sums) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Dhruv-byte-png/DSA_/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2404-most-frequent-even-element](https://github.com/Dhruv-byte-png/DSA_/tree/master/2404-most-frequent-even-element) |
+| [2784-check-if-array-is-good](https://github.com/Dhruv-byte-png/DSA_/tree/master/2784-check-if-array-is-good) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Dhruv-byte-png/DSA_/tree/master/3483-unique-3-digit-even-numbers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Dhruv-byte-png/DSA_/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/Dhruv-byte-png/DSA_/tree/master/3842-toggle-light-bulbs) |
@@ -150,6 +152,7 @@ This is just the beginning. 🌱
 | [1636-sort-array-by-increasing-frequency](https://github.com/Dhruv-byte-png/DSA_/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Dhruv-byte-png/DSA_/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1982-find-array-given-subset-sums](https://github.com/Dhruv-byte-png/DSA_/tree/master/1982-find-array-given-subset-sums) |
+| [2784-check-if-array-is-good](https://github.com/Dhruv-byte-png/DSA_/tree/master/2784-check-if-array-is-good) |
 | [3842-toggle-light-bulbs](https://github.com/Dhruv-byte-png/DSA_/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
