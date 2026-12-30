@@ -96,6 +96,7 @@ This is just the beginning. 🌱
 | [1390-four-divisors](https://github.com/Dhruv-byte-png/DSA_/tree/master/1390-four-divisors) |
 | [1688-count-of-matches-in-tournament](https://github.com/Dhruv-byte-png/DSA_/tree/master/1688-count-of-matches-in-tournament) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Dhruv-byte-png/DSA_/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2235-add-two-integers](https://github.com/Dhruv-byte-png/DSA_/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/2396-strictly-palindromic-number) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/Dhruv-byte-png/DSA_/tree/master/2443-sum-of-number-and-its-reverse) |
 | [3360-stone-removal-game](https://github.com/Dhruv-byte-png/DSA_/tree/master/3360-stone-removal-game) |
