@@ -587,4 +587,8 @@ This is just the beginning. 🌱
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Dhruv-byte-png/DSA_/tree/master/0705-design-hashset) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Dhruv-byte-png/DSA_/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
