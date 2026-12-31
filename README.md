@@ -100,6 +100,7 @@ This is just the beginning. 🌱
 | [2396-strictly-palindromic-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/Dhruv-byte-png/DSA_/tree/master/2413-smallest-even-multiple) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/Dhruv-byte-png/DSA_/tree/master/2443-sum-of-number-and-its-reverse) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3360-stone-removal-game](https://github.com/Dhruv-byte-png/DSA_/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Dhruv-byte-png/DSA_/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Dhruv-byte-png/DSA_/tree/master/3870-count-commas-in-range) |
@@ -391,6 +392,7 @@ This is just the beginning. 🌱
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Dhruv-byte-png/DSA_/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/Dhruv-byte-png/DSA_/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1323-maximum-69-number](https://github.com/Dhruv-byte-png/DSA_/tree/master/1323-maximum-69-number) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Dhruv-byte-png/DSA_/tree/master/2600-k-items-with-the-maximum-sum) |
 ## Stack
 |  |
 | ------- |
